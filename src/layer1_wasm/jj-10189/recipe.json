@@ -23,11 +23,11 @@
         "release": "latest"
       },
       "accepted": {
-        "commit": "d16ee1fc88a72c54142241b079a34bbf3b033bc0",
-        "versionOrName": "d16ee1fc88a72c54142241b079a34bbf3b033bc0",
-        "buildKey": "49270b232c527570badc342b3d8facafe57be05018a54c2b27528383b6e5afa5",
-        "elfSha256": "9a572b6e009a6cf80550caaf49a86948702904b597e1ca6f8a24846cc02a7a37",
-        "buildInfoSha256": "0549ac5b17f362d9927416f96ac5b331136662a8567a084c881448f9015a016a"
+        "commit": "7c41378fabc3603d72c4b77fc3ab77cc0aab1412",
+        "versionOrName": "7c41378fabc3603d72c4b77fc3ab77cc0aab1412",
+        "buildKey": "217ab31b8c190a571f171a6cf8f3aadae3b5eaf6b1f8e8ecce60594416f95a5d",
+        "elfSha256": "ece2b46ec3f94371a1ce8e2328ab9fc7d81258cd65f1577bedf94b51cbc30106",
+        "buildInfoSha256": "da96d3025c53c6a003e9e3eef7c9bd211f6cd5cfe56fdc6104811bc056ad324e"
       }
     },
     {
