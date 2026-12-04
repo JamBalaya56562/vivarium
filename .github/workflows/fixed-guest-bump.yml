@@ -41,7 +41,7 @@ jobs:
           case "${RECIPE}" in
             *..*) echo "recipe path must not contain .." >&2; exit 1 ;;
           esac
-          if ! printf '%s' "${RECIPE}" | grep -Eq '^src/layer1_wasm/[A-Za-z0-9_./-]+/recipe\.json$'; then
+          if ! grep -Eq '^src/layer1_wasm/[A-Za-z0-9_./-]+/recipe\.json$' <<< "${RECIPE}"; then
             echo "recipe path must be src/layer1_wasm/.../recipe.json" >&2
             exit 1
           fi
