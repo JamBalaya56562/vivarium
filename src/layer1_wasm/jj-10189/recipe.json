@@ -17,7 +17,7 @@
       "role": "baseline",
       "tool": "jj",
       "repository": "https://github.com/jj-vcs/jj",
-      "commit": "d16ee1fc88a72c54142241b079a34bbf3b033bc0",
+      "commit": "7c41378fabc3603d72c4b77fc3ab77cc0aab1412",
       "fixture": "jj-10189",
       "reference": {
         "release": "latest"
