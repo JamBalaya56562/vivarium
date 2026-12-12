@@ -21,6 +21,15 @@ resource "github_repository" "this" {
 
   archived = false
 
+  security_and_analysis {
+    secret_scanning {
+      status = "enabled"
+    }
+    secret_scanning_push_protection {
+      status = "enabled"
+    }
+  }
+
   lifecycle {
     prevent_destroy = true
     ignore_changes  = [pages]
@@ -29,6 +38,11 @@ resource "github_repository" "this" {
 
 resource "github_repository_vulnerability_alerts" "this" {
   repository = github_repository.this.name
+}
+
+resource "github_repository_dependabot_security_updates" "this" {
+  repository = github_repository_vulnerability_alerts.this.repository
+  enabled    = true
 }
 
 resource "github_repository_pages" "this" {
