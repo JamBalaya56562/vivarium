@@ -7,7 +7,7 @@
 #
 # `util-linux` provides the `flock(1)` CLI wrapper around
 # `flock(2)`; `bash` is for the wrapper script.
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache util-linux bash
 

@@ -12,7 +12,7 @@
 # GNU findutils is installed for `-print0`. BusyBox `find`
 # supports it too, but using the GNU one keeps the verdict
 # identical across alpine and Debian-style distros.
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache findutils bash grep
 
