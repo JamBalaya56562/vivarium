@@ -40,11 +40,11 @@
         "branch": "fix-10189"
       },
       "accepted": {
-        "commit": "9e76fc9f37190cb508df992272bd5dbd96bf7ff0",
-        "versionOrName": "9e76fc9f37190cb508df992272bd5dbd96bf7ff0",
-        "buildKey": "62c7e4e59a6ecde421d6d44a34a7ebc2bb366e4d4c27b83e59feb6e7998a1ae3",
-        "elfSha256": "7ebb74e3a12ae9a9a7ac62b7abd54e164ec3c81d4aff5d2b14edeab0dffe856a",
-        "buildInfoSha256": "0b72c3c85206453cf8d8fd100a90158bfe1cebc23ff0415109646c87148559e9"
+        "commit": "ee719819ef931a655e4dd6e4191643a6fda6fd51",
+        "versionOrName": "ee719819ef931a655e4dd6e4191643a6fda6fd51",
+        "buildKey": "6dfa8f3405e9503fc62069f12575c71792ee1712894c55bda7c48c7b7e6618a1",
+        "elfSha256": "6e08603274b0154cb80ca35dcc8d364845073c9e26d8eb3b9be3b1e60fb2dca2",
+        "buildInfoSha256": "3b09519dcaf541a860ecf1a9982785bf14a96b6b3a7ebebceab0ca248303ee26"
       }
     }
   ]
