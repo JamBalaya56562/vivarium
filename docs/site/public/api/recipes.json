@@ -272,26 +272,6 @@
       "expected_runtime": "docker-snapshot",
       "page_url_ja": "https://aletheia-works.github.io/vivarium/ja/repro/postgres/lost-update/",
       "verdict_url": "https://aletheia-works.github.io/vivarium/repro/postgres/lost-update/verdict.json"
-    },
-    {
-      "slug": "motioneye-3524",
-      "layer": 3,
-      "project": "motioneye",
-      "issue": 0,
-      "pull": 3524,
-      "pull_url": "https://github.com/motioneye-project/motioneye/pull/3524",
-      "commit": "663a5be863dbd4c5b4c8d28fa3ef6d07c8e13609",
-      "commit_url": "https://github.com/motioneye-project/motioneye/commit/663a5be863dbd4c5b4c8d28fa3ef6d07c8e13609",
-      "title": "motionEye #3524 — API keys for scripts and integrations",
-      "preview_url": "https://sign-in.kokohore56562wanwan.xyz/motioneye-3524/",
-      "source_url": "https://github.com/aletheia-works/vivarium/tree/main/src/layer3_previews/motioneye-3524",
-      "language": "python",
-      "tags": [
-        "motioneye",
-        "auth",
-        "api-keys"
-      ],
-      "severity": "enhancement"
     }
   ]
 }
