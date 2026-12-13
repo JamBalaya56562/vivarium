@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "package": "@aletheia-works/formicarium",
-  "packageVersion": "0.14.0",
-  "tarballSha256": "39ee434dd92b5f65270c8b9bfda841b4d180672cad866df446d2c3e41a796f86",
-  "sourceCommit": "7991bdecd42d17f37bfe86fcde4a5bd0b8f6eea8",
+  "packageVersion": "0.15.0",
+  "tarballSha256": "d98f535bc099d217573aca5752f55ac39f061c014a17fe5a5da173fa483cb510",
+  "sourceCommit": "5813899c0dbe6976e3cfcf01a5bd4284dd33b978",
   "files": [
     {
       "path": "LICENSE",
@@ -19,19 +19,19 @@
     },
     {
       "path": "assets/paludarium/THIRD-PARTY-NOTICES.txt",
-      "sha256": "0988e6eb233a957d566e0a1bcff48307a3377ec5dcc9fe1f2138bcafff570c7f"
+      "sha256": "1ec8459858b6e6c056b719ec5bef88af1fbf9c543a0c8d05e7775efaf7a3a3e9"
     },
     {
       "path": "assets/paludarium/build-info.json",
-      "sha256": "174a2faed77fe9d49fe4c2a058a74cb1b51c289878a4584b906fd785e6806517"
+      "sha256": "6b5fa3c4651e440e441538119c76735c4e6d50c068449942744f2b073853f944"
     },
     {
       "path": "assets/paludarium/coordinator.mjs",
-      "sha256": "72559e7a1b0917e1dbe347667f32bbdd1f5e72ddac2224977ebf6dc25fd4cd81"
+      "sha256": "92b37797b7ba56d8775e6ab384c20fc25b03d2c247b4e6a20fd90a89161c8574"
     },
     {
       "path": "assets/paludarium/execution.mjs",
-      "sha256": "d7a6870b6faaab5d9cfa1964d41bad3157b1ef9f5b1497adbf51b10d047c4ade"
+      "sha256": "92c0fc84237dc329221966eb374c8783c715e2c4e97055cb983551936c1aa210"
     },
     {
       "path": "assets/paludarium/filesystem-snapshot.mjs",
@@ -39,15 +39,15 @@
     },
     {
       "path": "assets/paludarium/index.mjs",
-      "sha256": "29ed54c611cc12e3b919d7eb00ed041ce9583823ae0a217777a84e7b0e15b140"
+      "sha256": "bebcdeec94562422d10fb88462024bb48b287baaa12a5ab335952ab7f2c79d9b"
     },
     {
       "path": "assets/paludarium/jit-support.mjs",
-      "sha256": "d8fcd92a4b20c4d6aa0adb429065c1910ec31d5c00a761c4e1be9fc1aaf452d3"
+      "sha256": "65911471146a6b6636c312008b4311285ca72581cb8407a31b4f276cf5118204"
     },
     {
       "path": "assets/paludarium/paludarium.wasm",
-      "sha256": "54c4a046afb63e614845a058a19bac85ca4a94efc03ba254dcca16a22b31fd4f"
+      "sha256": "189655e87169734c49f7d790277710cbf7c7c94b1b4e16045d74fea4aeb9eb9a"
     },
     {
       "path": "assets/paludarium/relay-protocol.mjs",
@@ -55,15 +55,15 @@
     },
     {
       "path": "assets/paludarium/worker-support.mjs",
-      "sha256": "a54fe7ce37c18e0e429633a8ebe59646cd578067aeb81fef139112a146387be4"
+      "sha256": "5f1ea73dbabe668a8e5fcd29ac4c27c1171637c8559fba4fb06232cd9d913936"
     },
     {
       "path": "jsr.json",
-      "sha256": "988fad3f9cc2e5297b70b3d6f7b4a30d4755db9279e469ace4ab71b0f182d1f6"
+      "sha256": "d7bef7e1eedda0e74bcea295e83a4512d03214124d0edb8bf612fd5ae36015be"
     },
     {
       "path": "package.json",
-      "sha256": "f18e11b03f4c682b8c36c93d6712703366d23880212cba599e62d3d8fe588eb6"
+      "sha256": "149ca94a7fb83ed9d7a9ecdf71f61f2f50d5ee10e491e91ebb50da0ce6994480"
     },
     {
       "path": "runtime/command-parse.js",
@@ -115,7 +115,7 @@
     },
     {
       "path": "runtime/lifecycle.js",
-      "sha256": "4a2e88ceaab65cdc8a865205616ca612971cd6d7b6a97482b5978fcf507c4cca"
+      "sha256": "20092d09805825ae948aa6194a5bb990247d0f001fbde9e57280cab252eaf3ec"
     },
     {
       "path": "runtime/node/api.js",
