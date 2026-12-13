@@ -34,7 +34,7 @@
       "role": "fix",
       "tool": "jj",
       "repository": "https://github.com/marukome0743/jj",
-      "commit": "9e76fc9f37190cb508df992272bd5dbd96bf7ff0",
+      "commit": "ee719819ef931a655e4dd6e4191643a6fda6fd51",
       "fixture": "jj-10189",
       "reference": {
         "branch": "fix-10189"
